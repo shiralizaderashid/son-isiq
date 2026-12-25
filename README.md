@@ -13,4 +13,4 @@ A 3D hill-climb driving game for the browser. A lamplighter carries the last fla
 
 On a phone, use the on-screen pedals.
 
-This repository holds the built version of the game. Licences of the libraries and fonts it uses are in `licenses/`.
+This repository holds the built version of the game. Licences of the libraries, fonts and the dove recording it uses are in `licenses/`.

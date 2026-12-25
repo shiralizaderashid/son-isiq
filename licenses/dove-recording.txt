@@ -1,0 +1,8 @@
+# dove.wav
+
+Four phrases of a laughing dove (Spilopelia senegalensis).
+
+- Source: "Spilopelia senegalensis call in Tehran", 23 July 2016, https://commons.wikimedia.org/wiki/File:Spilopelia_senegalensis_call_in_Tehran.ogg
+- Author: MRG90
+- Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+- Changes: cut into single phrases, low and high frequencies filtered, level raised, mono 12 kHz. This edited file is under the same licence.
