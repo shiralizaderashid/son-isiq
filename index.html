@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Son İşıq</title>
+<meta name="description" content="3D təpə sürüşü: son alovu qürub təpələrindən keçir, mayakları yandır. Kompüterdə və telefonda.">
+<meta property="og:title" content="Son İşıq">
+<meta property="og:description" content="3D təpə sürüşü: son alovu qürub təpələrindən keçir, mayakları yandır. Kompüterdə və telefonda.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14070c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23200c12'/><path d='M16 5c5 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-6 7-13z' fill='%23ff7a2a'/></svg>">
+  <script type="module" crossorigin src="./assets/index-B-HCjCjA.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DtoAKloI.css">
+</head>
+<body>
+<canvas id="gl" aria-label="Oyun səhnəsi"></canvas>
+
+<div id="load"><p>Fənər yandırılır</p><i><b></b></i></div>
+
+<main id="menu" class="screen" hidden>
+  <header>
+    <h1>Son İşıq</h1>
+    <p>Gün batır. Son alovu təpələrdən keçir, yol boyu mayakları oyat.</p>
+  </header>
+  <section id="stages" role="radiogroup" aria-label="Yol"></section>
+  <section id="upgrades" aria-label="Emalatxana"></section>
+  <div class="go">
+    <button id="play" class="primary">Yola çıx</button>
+    <div class="seg" id="camSeg" role="radiogroup" aria-label="Kamera">
+      <button data-cam="side" role="radio">Yandan</button><button data-cam="chase" role="radio">Arxadan</button>
+    </div>
+  </div>
+</main>
+<div id="purse" hidden><span class="em"></span><b id="bank">0</b></div>
+<div id="opts" hidden>
+  <button id="optF" hidden>Tam ekran</button><button id="optQ"></button><button id="optS"></button>
+</div>
+
+<div id="hud" hidden>
+  <div class="tl"><strong id="dist">0</strong><span>m</span><em id="next"></em></div>
+  <div class="tr"><span class="em"></span><b id="run">0</b>
+    <button id="btnCam" title="Kamera (C)">Kamera</button><button id="btnPause" title="Fasilə (Esc)">Fasilə</button></div>
+  <div class="oil"><div class="pips" id="pips" aria-label="Fənərin şüşəsi"><i></i><i></i><i></i></div><div class="bar"><b id="oil"></b></div><label id="oilTxt">Lampa yağı</label></div>
+  <div id="toast" aria-live="polite"></div>
+  <p id="hint"></p>
+  <button class="pedal" id="pBrake">Əyləc</button><button class="pedal" id="pGas">Qaz</button>
+</div>
+
+<div id="over" class="sheet" hidden>
+  <h2 id="ovT"></h2><p id="ovP"></p>
+  <dl><div><dt>Məsafə</dt><dd id="ovD"></dd></div><div><dt>Mayak</dt><dd id="ovB"></dd></div><div><dt>Köz</dt><dd id="ovE"></dd></div><div><dt>Rekord</dt><dd id="ovR"></dd></div></dl>
+  <div class="row"><button id="again" class="primary">Yenidən</button><button id="toMenu">Emalatxana</button></div>
+</div>
+<div id="pause" class="sheet" hidden>
+  <h2>Fasilə</h2><p>Qaz: D və ya →. Əyləc: A və ya ←. Kamera: C. Yenidən: R.</p>
+  <div class="row"><button id="resume" class="primary">Davam et</button><button id="quit">Emalatxana</button></div>
+</div>
+
+</body>
+</html>
