@@ -10,8 +10,8 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#14070c">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23200c12'/><path d='M16 5c5 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-6 7-13z' fill='%23ff7a2a'/></svg>">
-  <script type="module" crossorigin src="./assets/index-Cb4-2cly.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Cvn6w7Gh.css">
+  <script type="module" crossorigin src="./assets/index-CP8XRea7.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CR5nqrhC.css">
 </head>
 <body>
 <canvas id="gl" aria-label="Game scene"></canvas>
@@ -41,10 +41,10 @@
   <div class="tl"><strong id="dist">0</strong><span>m</span><em id="next"></em></div>
   <div class="tr"><span class="em"></span><b id="run">0</b>
     <button id="btnCam" title="Camera (C)">Camera</button><button id="btnPause" title="Pause (Esc)">Pause</button></div>
-  <div class="oil"><div class="pips" id="pips" aria-label="Lantern glass"><i></i><i></i><i></i></div><div class="bar"><b id="oil"></b></div><label id="oilTxt">Lamp oil</label></div>
+  <div class="oil"><div class="pips" id="pips" aria-label="Lantern glass"><i></i><i></i><i></i></div><div class="dial" aria-hidden="true"><i id="needle"></i></div><div class="bar"><b id="oil"></b></div><label id="oilTxt">Lamp oil</label></div>
   <div id="toast" aria-live="polite"></div>
   <p id="hint"></p>
-  <button class="pedal" id="pBrake">Brake</button><button class="pedal" id="pGas">Gas</button>
+  <button class="pedal" id="pBrake" aria-label="Brake"><i></i><i></i></button><button class="pedal" id="pGas" aria-label="Gas"><i></i><i></i></button>
 </div>
 
 <div id="over" class="sheet" hidden>
@@ -53,7 +53,7 @@
   <div class="row"><button id="again" class="primary">Try again</button><button id="toMenu">Workshop</button></div>
 </div>
 <div id="pause" class="sheet" hidden>
-  <h2>Paused</h2><p>Gas: D or →. Brake: A or ←. Camera: C. Restart: R.</p>
+  <h2>Paused</h2><p class="keys">Gas: D or →. Brake: A or ←. Camera: C. Restart: R.</p><p class="taps">In the air, gas lifts the nose and brake drops it.</p>
   <div class="row"><button id="resume" class="primary">Resume</button><button id="quit">Workshop</button></div>
   <small class="credit">Dove recording: <a href="https://commons.wikimedia.org/wiki/File:Spilopelia_senegalensis_call_in_Tehran.ogg" target="_blank" rel="noopener">MRG90</a>, trimmed, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></small>
 </div>
