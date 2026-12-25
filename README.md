@@ -1,16 +1,16 @@
-# Son İşıq
+# Last Light
 
-Brauzerdə oynanan 3D təpə sürüşü. Fənərçi son alovu təpələrdən keçirir və yoldakı mayakları yandırır.
+A 3D hill-climb driving game for the browser. A lamplighter carries the last flame over the hills and lights the beacons along the road.
 
-**Oyna: https://shiralizaderashid.github.io/son-isiq/**
+**Play: https://shiralizaderashid.github.io/son-isiq/**
 
-| Düymə | İş |
+| Key | Action |
 | --- | --- |
-| D, → | Qaz (havada burnu qaldırır) |
-| A, ← | Əyləc, geri (havada burnu endirir) |
-| C | Yan / arxa kamera |
-| R / Esc | Yenidən / fasilə |
+| D, → | Gas (lifts the nose in the air) |
+| A, ← | Brake, reverse (drops the nose in the air) |
+| C | Side / chase camera |
+| R / Esc | Restart / pause |
 
-Telefonda ekrandakı pedallardan istifadə et.
+On a phone, use the on-screen pedals.
 
-Bu repoda oyunun yığılmış versiyası var. İstifadə olunan kitabxana və şriftlərin lisenziyaları `licenses/` qovluğundadır.
+This repository holds the built version of the game. Licences of the libraries and fonts it uses are in `licenses/`.
